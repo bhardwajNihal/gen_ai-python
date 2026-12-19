@@ -4,7 +4,7 @@
 - intro
 - variables, input, output, print
 - datatypes
-- loops 
+- loops  
 - conditinals
 - functions
 - comprehensions

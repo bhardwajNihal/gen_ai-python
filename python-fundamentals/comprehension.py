@@ -68,3 +68,29 @@ pairs = [
     for letter in ['a', 'b']
 ]
 print(pairs)
+
+
+
+#Dictionary Comprehensions
+
+
+names = ["Nihal", "Asha", "Ravi"]
+
+name_lengths = {
+    name: len(name)
+    for name in names
+}
+
+
+
+scores = {
+    "Nihal": 90,
+    "Asha": 85,
+    "Ravi": 78
+}
+
+bonus_scores = {
+    name: score + 5
+    for name, score in scores.items()
+}
+

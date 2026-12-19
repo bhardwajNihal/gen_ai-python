@@ -156,14 +156,21 @@
 # text.lower()                    # "  python is easy  "
 # text.upper()                    # "  PYTHON IS EASY  "
 # text.strip()                    # "Python Is Easy"
-# text.replace("Easy", "Powerful")
+# text.replace("Easy", "Powerful")      # "Python is Powerful"
 # text.split()                    # ["Python", "Is", "Easy"]
 # text.startswith("  Py")         # True
 # text.endswith("  ")             # True
 # text.count("P")                 # 1
 # ```
 
+
+##########
 # String methods usually return a new string; they do not change the original one.
+##########
+name = "nihal is a student"
+print(name.upper())
+print(name.replace("nihal", "rohit"))
+print(name)
 
 # text = "python"
 # text.upper()
